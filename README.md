@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/logo.png" alt="MetRix VPN" width="96">
+  <img src="docs/logo.png" alt="Astrix VPN" width="96">
 </p>
 
-<h1 align="center">MetRix VPN for Windows</h1>
+<h1 align="center">Astrix VPN for Windows</h1>
 
 <p align="center">
-  A fast, private VPN for Windows - modern tunnels, a kill switch and built-in ad &amp; tracker blocking, in one clean app.<br>
-  <b>Version 1.0.0 (build 10)</b>
+  A fast, private desktop VPN for Windows — built with Kotlin Compose Desktop, modern tunnel protocols, a WFP kill switch and built-in ad &amp; tracker blocking.<br>
+  <b>Version 2.0.0 (build 200)</b>
 </p>
 
 <p align="center">
@@ -15,48 +15,32 @@
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/screens/before.png" alt="Before connecting" width="420"></td>
-    <td align="center"><img src="docs/screens/after.png" alt="After connecting" width="420"></td>
+    <td align="center"><img src="docs/screens/home.png" alt="Home" width="320"></td>
+    <td align="center"><img src="docs/screens/protocol.png" alt="Protocol &amp; DNS" width="320"></td>
+    <td align="center"><img src="docs/screens/settings.png" alt="Settings" width="320"></td>
   </tr>
 </table>
 
-## What is MetRix VPN?
+## What is Astrix VPN?
 
-MetRix VPN is the Windows version of the MetRix VPN mobile app. It uses the same account, so your plan, devices and
-login follow you between your phone and your PC. Sign in with your email, or with a one-time **Login Code** generated in the phone app.
+Astrix VPN for Windows is the native desktop companion to the Astrix VPN mobile app. It shares the same account, so your plan, devices and usage follow you between your phone and your PC. Sign in with your email OTP or with a one-time **Login Code** generated in the mobile app.
 
 ## Features
 
-- **Several tunnel protocols** - WireGuard, HyperFlow, SecLink and OpenVPN (UDP / TCP), chosen per connection.
-- **Locations in dozens of countries**, with a live signal bar for each one and favourites.
-- **Kill switch** - blocks all traffic if the VPN drops, and restores the connection automatically.
-- **NetGuard** - account-wide blocking of ads, trackers, malware, crypto miners and more, with live statistics.
-- **Live map** - your country in red while unprotected, the exit country in green once connected.
-- **Real-time speed graph**, connection timer and your public IP at a glance.
-- **Light, dark and system theme**, a compact docked mode, and a collapsible icon menu.
-- **Automatic updates** from this page - stable releases by default, beta builds if you opt in.
-- **One account everywhere** - Free and Pro plans, device list and usage in the Account page.
+- **Modern tunnel protocols** — WireGuard (default), HyperFlow, SecLink and OpenVPN (UDP / TCP).
+- **6 DNS modes** — Google DNS (default), Cloudflare, Quad9, NextDNS, AdGuard and OpenDNS, plus server-managed automatic encryption.
+- **Live vector &amp; tile map** — straight-line scale-compensated zoom glide, Classic and Hexanautic map styles, and Auto / Best Location selection.
+- **Kill switch &amp; auto-reconnect** — blocks traffic if the tunnel drops and restores the connection automatically.
+- **NetGuard** — account-wide blocking of ads, trackers, crypto miners and malware with live stats.
+- **Glass &amp; Tinted appearance** — Dark, Light and System themes matched directly to the map palette, collapsible sidebar and compact Docked mode.
+- **System Tray integration** — live colored status indicator (green / amber / red), quick Connect/Disconnect menu, Start with Windows and Start minimized.
+- **Automatic updates** — built-in GitHub Releases updater supporting Stable and Beta channels.
+- **Server-side security** — per-device secret verification, server-authoritative plan/tag enforcement, runtime integrity checks and read-only server-assigned avatars.
 
 ## Install
 
-1. Download the installer for your PC from the [latest release](../../releases/latest):
-   - **MetRix-VPN-Setup-1.0.0-x64.exe** - 64-bit Windows (most PCs)
-   - **MetRix-VPN-Setup-1.0.0-ia32.exe** - 32-bit Windows
-2. Run it and accept the administrator prompt once (the VPN needs a small background service to create network adapters).
-3. Open MetRix VPN, sign in, pick a location and press **Connect**.
+1. Download **Astrix-VPN-Setup-2.0.0-x64.exe** from the [latest release](../../releases/latest).
+2. Run the installer and accept the administrator prompt once (required for the background tunnel helper service and Wintun adapter).
+3. Open **Astrix VPN**, sign in, pick a location (or leave **Auto** selected) and click **Connect**.
 
-**Requirements:** Windows 10 or 11 (64-bit or 32-bit). Not sure which one you have? Open *Settings - System - About* and look at *System type*.
-
-> The 32-bit edition has no OpenVPN engine: OpenVPN UDP locations connect with WireGuard instead. Everything else is identical.
-
-## Updates
-
-MetRix VPN checks this repository for new versions and offers them in **About**. You can also turn on **Beta updates** there to get test builds early.
-
-## Support
-
-Questions or problems? Open **About - Copy diagnostics** in the app and send it to us on Telegram: [@MetrixVPN_Support](https://t.me/MetrixVPN_Support).
-
----
-
-<sub>MetRix VPN for Windows. All rights reserved. Third-party components: AmneziaWG, Xray, OpenVPN and Wintun, each under its own licence.</sub>
+**Requirements:** Windows 10 or 11 (64-bit).
