@@ -13,6 +13,8 @@
 
 ### [⬇️ Download the installer](../../releases/latest)
 
+**English** · [Русский](README.ru.md) · [中文](README.zh-CN.md)
+
 </div>
 
 <table align="center">
